@@ -1,0 +1,15 @@
+# Realism level 3: stochastic / data-driven
+level: 3
+solar:
+  kind: clear_sky_clouds
+  peak_kwh: 2.0
+  cloud_noise: 0.3
+base_demand:
+  kind: double_peak_noise
+  base_kwh: 0.3
+  peak_kwh: 0.9
+  noise_std: 0.1
+prices:
+  kind: dynamic
+  data_file: null           # path to a price trace, if available
+  sell: 0.05

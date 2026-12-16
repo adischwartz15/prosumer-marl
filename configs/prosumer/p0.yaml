@@ -1,0 +1,3 @@
+# P0: solar + base demand only, no controllable units (level 0 of flexibility)
+name: p0
+units: {}

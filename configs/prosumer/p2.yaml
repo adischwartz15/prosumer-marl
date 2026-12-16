@@ -1,0 +1,10 @@
+# P2: P1 + shiftable load (e.g. dishwasher)
+defaults:
+  - p1
+  - _self_
+name: p2
+units:
+  shiftable:
+    max_rate_kwh: 1.0       # P_bar_shift per interval
+    discomfort_c: 0.05      # C_shift = c * (waiting energy)^2
+    profile: dishwasher     # scheduled demand L_shift_t (defined in signals)

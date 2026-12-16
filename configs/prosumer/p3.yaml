@@ -1,0 +1,9 @@
+# P3: P2 + curtailable load (e.g. air conditioning)
+defaults:
+  - p2
+  - _self_
+name: p3
+units:
+  curtailable:
+    discomfort_c: 0.2       # C_curt = c * (reduction)^2
+    profile: air_conditioning

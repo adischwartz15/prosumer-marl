@@ -1,0 +1,15 @@
+# Realism level 2: daily profiles (deterministic)
+level: 2
+solar:
+  kind: clear_sky
+  peak_kwh: 2.0             # panel capacity per interval at noon
+base_demand:
+  kind: double_peak
+  base_kwh: 0.3
+  peak_kwh: 0.9
+prices:
+  kind: time_of_use
+  buy_offpeak: 0.45
+  buy_peak: 0.90
+  peak_hours: [17, 22]
+  sell: 0.05

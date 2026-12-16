@@ -1,0 +1,11 @@
+# P1: + battery (storage). All energies in kWh per interval.
+# Initial values; tune them in Step 0 so that coordination matters.
+name: p1
+units:
+  battery:
+    capacity_kwh: 10.0      # E_bar
+    max_rate_kwh: 2.5       # P_bar per interval (5 kW over 30 min)
+    eta_charge: 0.9         # round trip 0.81, close to the proposal's 0.8
+    eta_discharge: 0.9
+    init_kwh: 5.0           # E_0; terminal constraint E_T >= E_0
+    wear_beta: 0.01         # C_bat = beta * a^2
