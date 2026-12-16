@@ -14,5 +14,6 @@ time:
 
 wandb:
   project: prosumer-marl
-  mode: offline        # change to "online" after running `wandb login`
+  entity: adi-thesis
+  mode: online
   tags: []

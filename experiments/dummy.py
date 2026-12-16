@@ -20,6 +20,7 @@ def main(cfg: DictConfig) -> None:
 
     run = wandb.init(
         project=cfg.wandb.project,
+        entity=cfg.wandb.entity,
         mode=cfg.wandb.mode,
         config=OmegaConf.to_container(cfg, resolve=True),
         tags=list(cfg.wandb.tags) + [cfg.prosumer.name],
